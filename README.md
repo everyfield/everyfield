@@ -13,4 +13,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<img alt="AHHHHHHHHHHHHHHHHHHHHHHHHHHH &quot;BIG MOUTH&quot;." src="https://github.com/everyfield/everyfield/blob/main/ahhhh.gif?raw=true" width="100%">
+<img alt="Well Well Well &quot;OHHH&quot;." src="https://github.com/everyfield/everyfield/blob/main/calp-cat.gif?raw=true" width="100%">
