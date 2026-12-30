@@ -30,4 +30,4 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GIT_DEFAULT_HASH: sha1
+          GIT_DEFAULT_HASH: sha256
