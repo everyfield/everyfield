@@ -28,6 +28,6 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
-          env:
+        env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GIT_DEFAULT_HASH: sha1
